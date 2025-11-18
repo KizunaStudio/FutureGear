@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>FutureGear — La technologie de demain</title>
+  <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@600&family=Open+Sans&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <!-- === NAVBAR === -->
+  <header class="navbar">
+    <div class="logo">⚙️ FutureGear</div>
+    <nav>
+      <ul class="nav-links">
+        <li><a href="#hero">Accueil</a></li>
+        <li><a href="#innovations">Innovations</a></li>
+        <li><a href="#technologie">Technologie</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+      <div class="burger">☰</div>
+    </nav>
+  </header>
+
+  <!-- === HERO SECTION === -->
+  <section id="hero" class="hero">
+    <canvas id="particles"></canvas>
+    <div class="hero-content">
+      <h1>La technologie de demain, aujourd’hui.</h1>
+      <p>Découvrez une nouvelle ère d’innovation, d’intelligence et de design futuriste.</p>
+      <a href="#innovations" class="btn-primary">Explorer</a>
+    </div>
+  </section>
+
+  <!-- === INNOVATIONS === -->
+  <section id="innovations" class="innovations">
+    <h2>Nos innovations</h2>
+    <div class="cards">
+      <div class="card">
+        <h3>VisionAI</h3>
+        <p>Une intelligence artificielle capable d’anticiper vos besoins avant même que vous ne les exprimiez.</p>
+      </div>
+      <div class="card">
+        <h3>NeuroLink</h3>
+        <p>Un casque cérébral révolutionnaire reliant l’esprit humain au monde numérique en temps réel.</p>
+      </div>
+      <div class="card">
+        <h3>HoloBand</h3>
+        <p>Un bracelet holographique multifonction projetant vos notifications et données en 3D.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- === TECHNOLOGIE === -->
+  <section id="technologie" class="technologie">
+    <div class="tech-content">
+      <div class="tech-text">
+        <h2>Notre technologie</h2>
+        <p>FutureGear conçoit des produits alliant esthétique, puissance et durabilité.  
+        Grâce à une ingénierie de pointe, nous façonnons un futur où l’humain et la machine évoluent en parfaite symbiose.</p>
+      </div>
+      <div class="tech-visual">
+        <img src="images/hologramme.png" alt="Hologramme futuriste">
+      </div>
+    </div>
+  </section>
+
+  <!-- === STATISTIQUES === -->
+  <section class="stats">
+    <h2>Nos chiffres</h2>
+    <div class="stats-grid">
+      <div class="stat">
+        <span class="number" data-target="98">0</span>%
+        <p>Taux d’innovation</p>
+      </div>
+      <div class="stat">
+        <span class="number" data-target="1200">0</span>+
+        <p>Partenaires mondiaux</p>
+      </div>
+      <div class="stat">
+        <span class="number" data-target="45">0</span>
+        <p>Prototypes actifs</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- === CONTACT === -->
+  <section id="contact" class="contact">
+    <h2>Contactez-nous</h2>
+    <form id="contact-form">
+      <input type="text" placeholder="Nom" required>
+      <input type="email" placeholder="Email" required>
+      <textarea placeholder="Votre message" rows="4" required></textarea>
+      <button type="submit" class="btn-secondary">Envoyer</button>
+    </form>
+  </section>
+
+  <!-- === FOOTER === -->
+  <footer>
+    <p>© 2025 FutureGear — Démonstration fictive. Ce site est un exemple de conception futuriste.</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
